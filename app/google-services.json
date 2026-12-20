@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "47086339071",
+    "project_id": "a207337-xieyiran-project2",
+    "storage_bucket": "a207337-xieyiran-project2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:47086339071:android:102c7604ceb67241209dca",
+        "android_client_info": {
+          "package_name": "com.example.a207337_xieyiran_drnorizal_project2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCLj6fUNdrJEkIIlVUw5DIvdecOZIX0iHQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
